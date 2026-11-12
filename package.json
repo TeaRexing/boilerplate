@@ -13,10 +13,11 @@
     "watch:css": "onchange \"src/scss/**/*\" -- npm run build:css",
     "build:css": "npm run css:lint && npm run css:scss && npm run css:autoprefixer",
     "css:prod": "npm run css:lint && npm run css:scss:prod && npm run css:autoprefixer",
-    "compress:images": "node scripts/optimize-images.js",
+    "build:images": "node scripts/optimize-images.js",
+    "watch:images": "onchange \"src/img/**/*\" -- npm run build:images",
     "watch:fonts": "onchange \"src/fonts/*\" -- npm run build:fonts",
     "build:fonts": "copy \"src/fonts/**/*\" public_html",
-    "watch:assets": "onchange \"src/assets/*\" -- npm run build:assets",
+    "watch:assets": "onchange \"src/assets/**/*\" -- npm run build:assets",
     "build:assets": "copy \"src/assets/**/*\" public_html",
     "js:lint": "eslint src/js/**/*.js",
     "build:js": "npm run js:lint && webpack --mode=production",
@@ -28,7 +29,7 @@
     "serve": "run-p server:*",
     "watch": "run-p build:* && run-p serve watch:*",
     "build": "run-p build:*",
-    "production": "npm run purge && run-p build:html build:js css:prod build:fonts build:assets && npm run compress:images",
+    "production": "npm run purge && run-p build:html build:js css:prod build:fonts build:assets && npm run build:images",
     "purge": "rimraf public_html/",
     "publish": "./scripts/sync.sh"
   },
@@ -61,13 +62,16 @@
     "sass": "^1.108.1",
     "sharp": "^0.35.5",
     "style-loader": "^4.0.0",
-    "stylelint": "^18.0.0",
+    "stylelint": "^17.0.0",
     "stylelint-config-standard-scss": "^17.0.0",
     "webpack": "^5.112.2",
     "webpack-cli": "^7.3.1"
   },
   "dependencies": {
-    "jquery": "^4.0.0"
+    "glightbox": "^3.3.1",
+    "jquery": "^4.0.0",
+    "macy": "^2.5.1",
+    "vanilla-cookieconsent": "^3.3.0"
   },
   "allowScripts": {
     "@parcel/watcher@2.5.6": true,
