@@ -9,8 +9,8 @@
       "locals": {
         "site": {
           "title": "Static Website Template",
-          "description": "Site Description",
           "tagline": "Add a tagline if needed",
+          "description": "Site Description",
           "type": "Website",
           "url": "https://example.com",
           "year": "2026",
@@ -18,7 +18,7 @@
           "keywords": "Static Template Keywords",
           "owner": "Jane Doe",
           "business": "Exmaple-Business",
-          "tax_id": "12/345/67890",
+          "ustid": "DE123456789",
           "street": "Example-Street 123",
           "pc_city": "12345 City",
           "authors": [
@@ -26,10 +26,10 @@
             "Jane Doe"
           ],
           "mail": "info@example.com",
-          "mobile": "+490123456789",
-          "mobile_display": "(+49) 01234 456 789",
-          "phone": "+490123456789",
-          "phone_display": "(+49) 01234 456 789",
+          "mobile": "+4912345678901",
+          "mobile_display": "+49123 4567 8901",
+          "phone": "+4912345678901",
+          "phone_display": "+49123 4567 8901",
           "socials": {
             "facebook": "https://www.facebook.com/johndoe",
             "instagram": "https://www.instagram.com/johndoe",
