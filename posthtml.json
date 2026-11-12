@@ -10,19 +10,31 @@
         "site": {
           "title": "Static Website Template",
           "description": "Site Description",
+          "tagline": "Add a tagline if needed",
           "type": "Website",
           "url": "https://example.com",
           "year": "2026",
           "language": "de",
-          "keywords": "Statice Template Keywords",
+          "keywords": "Static Template Keywords",
+          "owner": "Jane Doe",
+          "business": "Exmaple-Business",
+          "tax_id": "12/345/67890",
+          "street": "Example-Street 123",
+          "pc_city": "12345 City",
           "authors": [
             "John Doe",
-            "Max Muster"
+            "Jane Doe"
           ],
+          "mail": "info@example.com",
+          "mobile": "+490123456789",
+          "mobile_display": "(+49) 01234 456 789",
+          "phone": "+490123456789",
+          "phone_display": "(+49) 01234 456 789",
           "socials": {
             "facebook": "https://www.facebook.com/johndoe",
             "instagram": "https://www.instagram.com/johndoe",
-            "github": "https://www.github.com/johndoe"
+            "github": "https://www.github.com/johndoe",
+            "whatsapp": "https://wa.me/+490123456789"
           }
         }
       }
